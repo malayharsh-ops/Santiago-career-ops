@@ -1,0 +1,37 @@
+# Gmail Configuration for Santiago-Career-Ops
+
+gmail:
+  # Enable/disable Gmail integration
+  enabled: true
+
+  # Sender email (auto-set after OAuth)
+  sender_email: ""
+
+  # Gmail API scopes (permissions)
+  scopes:
+    - https://www.googleapis.com/auth/gmail.send
+    - https://www.googleapis.com/auth/gmail.readonly
+    - https://www.googleapis.com/auth/gmail.modify
+
+  # Email templates
+  templates:
+    # Subject line template for follow-ups
+    followup_subject: "Following up on {company} - {role}"
+
+    # Email signature
+    signature: |
+      Best regards,
+      {candidate_name}
+      {candidate_email}
+      {candidate_linkedin}
+
+  # Rate limiting
+  rate_limit:
+    max_emails_per_day: 100
+    max_emails_per_hour: 20
+
+  # Features
+  features:
+    auto_follow_up: false  # Automatic follow-ups (requires user opt-in)
+    track_opens: true      # Track email opens (if Gmail API allows)
+    save_sent_locally: true # Save copy in data/sent-emails.md

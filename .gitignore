@@ -39,3 +39,12 @@ bun.lock
 .claude/memory/
 career-dashboard
 package-lock.json
+
+# Gmail Integration - NEVER commit credentials!
+.env
+.env.local
+.env.*.local
+credentials.json
+token.json
+.auth/
+lib/.auth/
